@@ -1,0 +1,6 @@
+C:\Users\UCLAB410\Downloads\s14\Mibiblioteca\bin\Debug\Mibiblioteca.dll
+C:\Users\UCLAB410\Downloads\s14\Mibiblioteca\bin\Debug\Mibiblioteca.pdb
+C:\Users\UCLAB410\Downloads\s14\Mibiblioteca\obj\Debug\Mibiblioteca.csproj.AssemblyReference.cache
+C:\Users\UCLAB410\Downloads\s14\Mibiblioteca\obj\Debug\Mibiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB410\Downloads\s14\Mibiblioteca\obj\Debug\Mibiblioteca.dll
+C:\Users\UCLAB410\Downloads\s14\Mibiblioteca\obj\Debug\Mibiblioteca.pdb

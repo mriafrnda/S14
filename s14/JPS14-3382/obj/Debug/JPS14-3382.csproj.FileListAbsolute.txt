@@ -1,0 +1,11 @@
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\bin\Debug\JPS14-3382.exe.config
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\bin\Debug\JPS14-3382.exe
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\bin\Debug\JPS14-3382.pdb
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\bin\Debug\Mibiblioteca.dll
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\bin\Debug\Mibiblioteca.pdb
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\obj\Debug\JPS14-3382.csproj.AssemblyReference.cache
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\obj\Debug\JPS14-3382.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\obj\Debug\JPS14-3382.csproj.Up2Date
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\obj\Debug\JPS14-3382.exe
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\obj\Debug\JPS14-3382.pdb
+C:\Users\UCLAB410\Downloads\s14\JPS14-3382\obj\Debug\JPS14-3382.exe.config
